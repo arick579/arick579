@@ -10,14 +10,14 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&width=580&lines=Computer+Science+%26+Cybersecurity;AI+Engineering+%26+Database+Systems;DevSecOps+%26+AI+Security" alt="Typing SVG Header">
 </picture>
 
-### 🎓 Education: Third-Year Undergraduate Student Studying Computer Science & Cybersecurity 💻 
+### 🎓 Education: Third-Year Undergraduate Student Studying Computer Science & Cybersecurity 
 
 ### 🏎️ Interests: DevSecOps, AppSec, AI Security, Database Systems, Security Engineering, Cloud Security Engineering
 
 ### 📬 Reach me at: [arickd38@gmail.com](mailto:arickd38@gmail.com)
 
-
-### Tech Stack
+ 
+### 💻 Tech Stack 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B_17%2F20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
