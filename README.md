@@ -14,7 +14,7 @@
 
 ### 🏎️ Interested in DevSecOps, AppSec, AI Security, Database Systems, Security Engineering, Cloud Security Engineering
 
-### 💻 Reach me @ [arickd38@gmail.com](mailto:arickd38@gmail.com)
+### 💻 Reach me at [arickd38@gmail.com](mailto:arickd38@gmail.com)
 
  
 ### Tech Stack 
