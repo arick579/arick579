@@ -10,7 +10,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&width=580&lines=Computer+Science+%26+Cybersecurity;AI+Engineering+%26+Database+Systems;DevSecOps+%26+AI+Security" alt="Typing SVG Header">
 </picture>
 
-### 🎓 Third-Year Computer Science & Cybersecurity Student
+### 🎓 University Student Studying Computer Science & Cybersecurity 
 
 ### 🏎️ Interests: DevSecOps, AppSec, AI Security, Database Systems, Security Engineering, Cloud Security Engineering
 
@@ -20,7 +20,7 @@
 ### Tech Stack 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=yellow) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 
-### Cloud & Infrastructure
+### Cloud, Data & Infrastructure
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### Security & DevSecOps
