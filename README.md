@@ -12,7 +12,7 @@
 
 ### 🎓 Third-Year Computer Science & Cybersecurity Student
 
-### 🏎️ Interested in DevSecOps, AppSec, AI Security, Database Systems, Security Engineering, Cloud Security Engineering
+### 🏎️ Interests: DevSecOps, AppSec, AI Security, Database Systems, Security Engineering, Cloud Security Engineering
 
 ### 💻 Reach me at [arickd38@gmail.com](mailto:arickd38@gmail.com)
 
