@@ -10,11 +10,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&width=580&lines=Computer+Science+%26+Cybersecurity;AI+Engineering+%26+Database+Systems;DevSecOps+%26+AI+Security" alt="Typing SVG Header">
 </picture>
 
-### 🎓 Computer Science & Cybersecurity University Student
+### 🎓 Computer Science & Cybersecurity Student
 
-### 🏎️ Interests: DevSecOps, AppSec, AI Security, Database Systems, Security Engineering, Cloud Security Engineering
+### 🏎️ Interests in DevSecOps, AppSec, AI Security, Database Systems, Security Engineering, Cloud Security Engineering
 
-### 📬 Reach me at [arickd38@gmail.com](mailto:arickd38@gmail.com)
+### 📬 Email [arickd38@gmail.com](mailto:arickd38@gmail.com)
 
  
 ### 💻 Tech Stack 
