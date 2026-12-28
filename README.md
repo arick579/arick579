@@ -12,7 +12,7 @@
 
 ### 🎓 Computer Science & Cybersecurity Student
 
-### 💡 Interests: DevSecOps, AppSec, AI Security, Database Systems, Security Engineering, Cloud Security Engineering
+### 💡 Interests: DevSecOps, AppSec, AI Security, Database Systems, Software & Security Engineering, Cloud Security Engineering, Information Technology
 
  
 ### 💻 Tech Stack 
