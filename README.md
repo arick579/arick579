@@ -14,7 +14,7 @@
 
 ### 💡 Interests: DevSecOps, AppSec, AI Security, Database Systems, Software & Security Engineering, Cloud Security Engineering, Information Technology
 
-### 📬 [arickd38@gmail.com](mailto:arickd38@gmail.com)
+### 📬 Reach me at: [arickd38@gmail.com](mailto:arickd38@gmail.com)
 
  
 ### 💻 Tech Stack 
